@@ -105,8 +105,8 @@ Device checks and their results are documented at [docs/validation.md](docs/vali
 
 ## References
 
-- [USP campus bus routes](https://puspc.usp.br/linhas-de-onibus/).
-- [SPTrans developer portal](https://www.sptrans.com.br/desenvolvedores/).
-- [GTFS schedule reference](https://gtfs.org/documentation/schedule/reference/).
-- [OpenStreetMap copyright and attribution](https://www.openstreetmap.org/copyright).
-- [Live-position behaviour and access](docs/live_positions.md).
+- [USP campus bus routes](https://puspc.usp.br/linhas-de-onibus)
+- [SPTrans developer portal](https://www.sptrans.com.br/desenvolvedores)
+- [GTFS schedule reference](https://gtfs.org/documentation/schedule/reference)
+- [OpenStreetMap copyright and attribution](https://www.openstreetmap.org/copyright)
+- [Live-position behaviour and access](docs/live_positions.md)
