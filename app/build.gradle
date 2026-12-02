@@ -1,0 +1,22 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'org.circularcollider'
+    compileSdk 33
+
+    defaultConfig {
+        applicationId 'org.circularcollider'
+        minSdk 26
+        targetSdk 33
+        // UTC minutes since the Unix epoch; Android requires an integer.
+        versionCode 29936263
+        versionName '2026-12-02T0143Z'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
